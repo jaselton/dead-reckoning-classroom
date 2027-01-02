@@ -1,4 +1,10 @@
 # Dead Reckoning Classroom
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="launch-still.webp">
+  <img src="launch.webp" width="100%" alt="Dead Reckoning Classroom. Rebuild the order from the logs.">
+</picture>
+
 **Can four destroyers share a berth?** Read the original watch logs, reconstruct the order of the ships and decide how much precision belongs on a map.
 
 ![The Pearl Harbor log exercise](preview.png)
